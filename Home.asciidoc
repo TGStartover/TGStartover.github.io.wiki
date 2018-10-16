@@ -1,7 +1,1 @@
-<html>
-<body>
-<head>
-TGStartover
-</head>
-</body>
-</html>
+SSR
